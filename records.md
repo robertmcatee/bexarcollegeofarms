@@ -14,9 +14,9 @@
   .rec-entry h2 { font-weight: 600; font-size: 1.35em; margin: 0 0 .2em; text-align: left; letter-spacing: 0; }
   .rec-status { color: #6b6252; font-style: italic; margin: 0 0 .7em; }
   .rec-blazon { font-size: 1.02em; line-height: 1.55; margin: 0 0 .8em; }
-  .rec-dl-list { display: grid; grid-template-columns: 6.5em 1fr; gap: .2em .7em; margin: 0 0 .7em; font-size: .95em; }
-  .rec-dl-list dt { color: #8a6d2f; font-variant: small-caps; letter-spacing: .04em; font-weight: 600; }
-  .rec-dl-list dd { margin: 0; }
+  .markdown-body .rec-dl-list { display: grid; grid-template-columns: 6.5em 1fr; gap: .2em .7em; margin: 0 0 .7em; font-size: .95em; }
+  .markdown-body .rec-dl-list dt { color: #8a6d2f; font-variant: small-caps; letter-spacing: .04em; font-weight: 600; font-style: normal; margin: 0; padding: 0; }
+  .markdown-body .rec-dl-list dd { margin: 0; padding: 0; }
   .rec-dl { font-size: .9em; }
   .rec-foot { border-top: 1px solid #d8d2c2; margin-top: 2em; padding-top: .9em; color: #6b6252; font-size: .9em; }
 </style>
@@ -49,7 +49,7 @@ de B&eacute;xar, bears no arms and so has no record.</p>
     {% endfor %}
     {% if rec.achievement.supporters %}
     <dt>Supporters</dt>
-    <dd>{% for s in rec.achievement.supporters %}{{ s.side }}: {{ s.charge }}{% if s.attitude %} {{ s.attitude }}{% endif %}{% if s.tincture %} {{ s.tincture }}{% endif %}{% if s.detail %} ({{ s.detail }}){% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}</dd>
+    <dd>{% for s in rec.achievement.supporters %}{% if s.side %}{{ s.side }}: {% endif %}{{ s.charge }}{% if s.attitude %} {{ s.attitude }}{% endif %}{% if s.tincture %} {{ s.tincture }}{% endif %}{% if s.detail %} ({{ s.detail }}){% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}</dd>
     {% endif %}
     {% if rec.achievement.external_ornaments %}
     <dt>Ornaments</dt>
