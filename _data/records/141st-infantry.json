@@ -1,0 +1,74 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:141st-infantry",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "141st Infantry Regiment"
+  },
+  "status": "granted",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "per pale",
+        "tinctures": [
+          "argent",
+          "gules"
+        ]
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "fleur-de-lis",
+          "tincture": "azure"
+        },
+        {
+          "kind": "charge",
+          "name": "badge",
+          "detail": "the badge of the 3d Brigade, 1st Division, 4th Army Corps, during the Spanish-American War",
+          "tincture": "proper"
+        },
+        {
+          "kind": "ordinary",
+          "name": "chief",
+          "detail": "dancetté",
+          "tincture": "azure",
+          "charges": [
+            {
+              "kind": "charge",
+              "name": "mullet",
+              "detail": "of the fifth (per the Institute's blazon)"
+            }
+          ]
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "argent",
+        "gules"
+      ],
+      "elements": [
+        {
+          "charge": "mullet",
+          "tincture": "argent"
+        },
+        {
+          "charge": "garland",
+          "detail": "of live oak and olive",
+          "tincture": "proper",
+          "relation": "encircling the mullet"
+        }
+      ]
+    },
+    "motto": {
+      "text": "Remember the Alamo",
+      "language": "en"
+    }
+  },
+  "blazon": "Per pale Argent and Gules, a fleur-de-lis Azure and the badge of the 3d Brigade, 1st Division, 4th Army Corps, during the Spanish-American War, Proper fimbriated of the first; on a chief dancetté of the third a mullet of the fifth. (Blazon of the U.S. Army Institute of Heraldry, quoted verbatim; the arms were approved 5 March 1931.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "Blazon of the U.S. Army Institute of Heraldry, quoted verbatim in the blazon view; the arms were approved 5 March 1931. Crest: that for the regiments and separate battalions of the Texas Army National Guard."
+}

@@ -1,0 +1,52 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:utsa",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "University of Texas at San Antonio"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "tenne",
+        "detail": "the University's orange"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "grooves embowed",
+          "number": 3,
+          "tincture": "argent",
+          "detail": "cutting the shield, the base tier ending in an upward point"
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "tenne",
+        "argent"
+      ],
+      "elements": [
+        {
+          "charge": "roadrunner",
+          "tincture": "proper"
+        }
+      ]
+    },
+    "external_ornaments": [
+      "the shield stands at the centre of the University's circular crest, ringed by the words THE UNIVERSITY OF TEXAS AT SAN ANTONIO"
+    ],
+    "motto": {
+      "text": "Disciplina Praesidium Civitatis",
+      "language": "la"
+    }
+  },
+  "blazon": "A shield Orange cut by three grooves embowed Argent, the base tier ending in an upward point. Crest: on a wreath Orange and Argent, a roadrunner proper. (Blazon rendered descriptively from the published depiction; no official blazon exists. The shield stands at the centre of the University's circular crest, ringed by the words THE UNIVERSITY OF TEXAS AT SAN ANTONIO.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "No official blazon exists; the record follows the published depiction, as the Roll entry states."
+}

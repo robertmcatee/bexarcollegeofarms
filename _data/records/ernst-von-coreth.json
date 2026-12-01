@@ -1,0 +1,54 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:ernst-von-coreth",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Ernst, Count von Coreth"
+  },
+  "status": "inherited",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "quarterly"
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "bars",
+          "number": 3,
+          "tincture": "or",
+          "position": "in the first and fourth quarters (fields Azure)"
+        },
+        {
+          "kind": "charge",
+          "name": "lion",
+          "tincture": "or",
+          "position": "in the second quarter",
+          "detail": "lying along the bend facing the centre (field per bend sinister, in chief Gules)"
+        },
+        {
+          "kind": "charge",
+          "name": "star",
+          "number": 2,
+          "detail": "eight-pointed, counterchanged (fields Gules and Argent)",
+          "position": "in the second and third quarters"
+        },
+        {
+          "kind": "charge",
+          "name": "inescutcheon",
+          "pattern": "paly of four",
+          "tinctures": [
+            "gules",
+            "argent"
+          ],
+          "position": "overall"
+        }
+      ]
+    }
+  },
+  "blazon": "Quarterly: first and fourth, Azure, three bars Or; second, per bend sinister, in chief Gules a lion Or lying along the bend facing the centre, below, divided by a line per bend from the bend to the base corner, Gules and Argent, two eight-pointed stars counterchanged; third, as the second reversed; overall an inescutcheon paly of four Gules and Argent. (After the counts' arms of 1766 as recorded in Siebmacher's Wappenbuch, vol. 4, Tirol (1857), p. 4 and plate 4; also in Tyroff's Wappen aller fürstlichen und gräflichen Häuser der österreichischen Monarchie (1853) and in Spreti's Enciclopedia Storico-Nobiliare Italiana, vol. II.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:san-antonio-german-club",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "San Antonio German Club"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "per bend sinister",
+        "tinctures": [
+          "gules",
+          "argent"
+        ]
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "crescent",
+          "tincture": "argent",
+          "position": "in dexter"
+        },
+        {
+          "kind": "charge",
+          "name": "mullet",
+          "tincture": "argent",
+          "position": "in dexter"
+        },
+        {
+          "kind": "charge",
+          "name": "lyre",
+          "tincture": "gules",
+          "position": "in sinister"
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "argent",
+        "gules"
+      ],
+      "elements": [
+        {
+          "charge": "lyre",
+          "tincture": "gules"
+        }
+      ]
+    },
+    "supporters": [
+      {
+        "charge": "palm tree",
+        "side": "dexter"
+      },
+      {
+        "charge": "palm tree",
+        "side": "sinister"
+      }
+    ],
+    "external_ornaments": [
+      "below the shield, a scroll inscribed SAN ANTONIO GERMAN CLUB"
+    ]
+  },
+  "blazon": "Per bend sinister: dexter Gules, a crescent and a mullet Argent; sinister Argent, a lyre Gules. The shield is flanked by two palm trees, and below it a scroll is inscribed SAN ANTONIO GERMAN CLUB. Crest: on a wreath Argent and Gules, a lyre Gules. (Blazon rendered descriptively from the club's depiction.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

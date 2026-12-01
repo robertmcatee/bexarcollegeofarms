@@ -1,0 +1,65 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:order-of-the-alamo",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Order of the Alamo"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "purpure"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "mullet",
+          "detail": "of five points, fimbriated Or",
+          "tincture": "purpure",
+          "relation": "encircled by the wreath"
+        },
+        {
+          "kind": "charge",
+          "name": "wreath",
+          "tincture": "or",
+          "detail": "of live oak in dexter and olive in sinister, tied with a ribbon Or"
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "purpure",
+        "or"
+      ],
+      "elements": [
+        {
+          "charge": "crown",
+          "tincture": "or"
+        }
+      ]
+    },
+    "supporters": [
+      {
+        "charge": "griffin",
+        "attitude": "segreant",
+        "tincture": "or",
+        "detail": "langued Gules",
+        "side": "dexter"
+      },
+      {
+        "charge": "griffin",
+        "attitude": "segreant",
+        "tincture": "or",
+        "detail": "langued Gules",
+        "side": "sinister"
+      }
+    ]
+  },
+  "blazon": "Purpure, a mullet of five points Purpure fimbriated Or encircled by a wreath of live oak in dexter and olive in sinister Or, tied with a ribbon Or. Crest: on a wreath Purpure and Or, a crown Or. Supporters: on either side a griffin segreant Or, langued Gules.",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

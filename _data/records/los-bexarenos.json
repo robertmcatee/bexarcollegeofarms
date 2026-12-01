@@ -1,0 +1,44 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:los-bexarenos",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Los Bexareños Genealogical and Historical Society"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "per fess"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "mullet",
+          "tincture": "or",
+          "position": "in base (field Azure)"
+        },
+        {
+          "kind": "charge",
+          "name": "laurel branch",
+          "number": 2,
+          "tincture": "argent",
+          "position": "in base"
+        }
+      ]
+    },
+    "external_ornaments": [
+      "the escutcheon encircled by a collar of interlaced links Or, in the manner of the collar of the Golden Fleece",
+      "the escutcheon ensigned with the royal crown of Spain"
+    ],
+    "motto": {
+      "text": "Our History, Our Roots, Our Family / Nuestra Historia, Nuestras Raíces, Nuestra Familia"
+    }
+  },
+  "blazon": "Per fess: in chief per pale, dexter quarterly Castile and León, sinister Argent the Mexican national emblem proper; in base Azure, a mullet Or between two laurel branches Argent; the escutcheon encircled by a collar of interlaced links Or, in the manner of the collar of the Golden Fleece, and ensigned with the royal crown of Spain. (Blazon rendered descriptively from the Society's emblem; no official blazon is published.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "In chief per pale: dexter quarterly Castile and León; sinister Argent, the Mexican national emblem proper. Blazon rendered descriptively from the Society's emblem; no official blazon."
+}

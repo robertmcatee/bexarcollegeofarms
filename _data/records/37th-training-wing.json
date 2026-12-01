@@ -1,0 +1,36 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:37th-training-wing",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "37th Training Wing"
+  },
+  "status": "granted",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "azure"
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "saltire",
+          "tincture": "or"
+        },
+        {
+          "kind": "ordinary",
+          "name": "bordure",
+          "detail": "diminished",
+          "tincture": "or"
+        }
+      ]
+    }
+  },
+  "blazon": "Azure, a saltire within a diminished border Or. Attached below the shield, a White scroll edged with a narrow Yellow border and inscribed '37 TRAINING WING' in Blue letters. (Emblem blazon of the Air Force Historical Research Agency, quoted verbatim.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "Emblem blazon of the Air Force Historical Research Agency, quoted verbatim in the blazon view."
+}

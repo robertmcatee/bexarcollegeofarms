@@ -1,0 +1,61 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:john-o-meusebach",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "John O. Meusebach"
+  },
+  "status": "inherited",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "per fess",
+        "tinctures": [
+          "gules",
+          "argent"
+        ]
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "wreath",
+          "number": 2,
+          "tincture": "vert",
+          "position": "in chief",
+          "arrangement": "side by side"
+        },
+        {
+          "kind": "charge",
+          "name": "Moor's head",
+          "detail": "reversed",
+          "position": "in base"
+        }
+      ]
+    },
+    "crest": {
+      "elements": [
+        {
+          "charge": "demi-Moor",
+          "detail": "reversed"
+        }
+      ]
+    },
+    "helm": {
+      "form": "crowned helm",
+      "basis": "borne"
+    },
+    "mantling": {
+      "outside": "gules",
+      "lining": "argent"
+    },
+    "motto": {
+      "text": "Tenax Propositi",
+      "language": "la"
+    }
+  },
+  "blazon": "Per fess Gules and Argent; in chief two wreaths Vert side by side; in base a Moor's head reversed.",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

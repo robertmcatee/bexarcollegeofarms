@@ -1,0 +1,72 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:bexar-county",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Bexar County"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "quarterly",
+        "tinctures": [
+          "argent",
+          "azure",
+          "vert",
+          "gules"
+        ]
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "bend",
+          "tincture": "sable",
+          "position": "in the first quarter"
+        },
+        {
+          "kind": "ordinary",
+          "name": "orle",
+          "detail": "of eight chain links",
+          "tincture": "or",
+          "position": "overall"
+        },
+        {
+          "kind": "charge",
+          "name": "mission",
+          "detail": "Mission San Francisco de la Espada",
+          "tincture": "argent",
+          "position": "in the second quarter"
+        },
+        {
+          "kind": "charge",
+          "name": "eagle",
+          "attitude": "displayed",
+          "tincture": "or",
+          "position": "in the third quarter"
+        },
+        {
+          "kind": "charge",
+          "name": "mullet",
+          "tincture": "argent",
+          "position": "in the fourth quarter, in chief"
+        },
+        {
+          "kind": "charge",
+          "name": "cannon",
+          "tincture": "argent",
+          "position": "in the fourth quarter, in base"
+        }
+      ]
+    },
+    "external_ornaments": [
+      "a Spanish ducal coronet above the shield",
+      "below the shield, a banner inscribed BEXAR"
+    ]
+  },
+  "blazon": "Quarterly: first, Argent, a bend Sable; an orle of eight chain links Or overall; second, Azure, Mission San Francisco de la Espada Argent; third, Vert, an eagle displayed Or; fourth, Gules, in chief a mullet and in base a cannon, both Argent. Above the shield, a Spanish ducal coronet; below, a banner inscribed BEXAR.",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

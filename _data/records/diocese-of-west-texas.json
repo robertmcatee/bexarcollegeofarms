@@ -1,0 +1,75 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:diocese-of-west-texas",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Episcopal Diocese of West Texas"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "quarterly",
+        "tinctures": [
+          "gules",
+          "azure",
+          "azure",
+          "gules"
+        ]
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "cross throughout",
+          "tincture": "argent",
+          "position": "overall"
+        },
+        {
+          "kind": "charge",
+          "name": "the Alamo",
+          "detail": "a representation of the Alamo",
+          "tincture": "argent",
+          "position": "in the first quarter"
+        },
+        {
+          "kind": "charge",
+          "name": "mullet",
+          "tincture": "argent",
+          "position": "in the second quarter"
+        },
+        {
+          "kind": "charge",
+          "name": "lion of Saint Mark",
+          "tincture": "or",
+          "position": "in the third quarter"
+        },
+        {
+          "kind": "charge",
+          "name": "bull of Saint Luke",
+          "tincture": "or",
+          "position": "in the fourth quarter"
+        },
+        {
+          "kind": "charge",
+          "name": "inescutcheon",
+          "tincture": "azure",
+          "position": "overall",
+          "detail": "bearing a trophy of six flags and a dovetailed banner Argent charged with a cross Gules"
+        }
+      ]
+    },
+    "external_ornaments": [
+      "the shield ensigned with a bishop's mitre"
+    ],
+    "motto": {
+      "text": "Πάντα δυνατὰ τῷ πιστεύοντι — Everything is possible to one who has faith (Mark 9:23)",
+      "language": "el",
+      "translation": "Everything is possible to one who has faith (Mark 9:23)"
+    }
+  },
+  "blazon": "Quarterly Gules and Azure, a cross throughout Argent between: in the first quarter a representation of the Alamo Argent; in the second a mullet Argent; in the third the lion of Saint Mark Or; in the fourth the bull of Saint Luke Or; overall an escutcheon Azure bearing a trophy of six flags and a dovetailed banner Argent charged with a cross Gules. The shield is ensigned with a bishop's mitre, and below it a scroll bears the motto. (Blazon rendered from the diocese's own account of its shield and the description at Heraldry of the World.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

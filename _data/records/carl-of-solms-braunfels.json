@@ -1,0 +1,54 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:carl-of-solms-braunfels",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Prince Carl of Solms-Braunfels"
+  },
+  "status": "inherited",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "or",
+        "detail": "semy of billets Azure"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "lion",
+          "attitude": "rampant",
+          "tincture": "azure"
+        }
+      ]
+    },
+    "crest": {
+      "elements": [
+        {
+          "charge": "lion",
+          "attitude": "sejant affronty",
+          "tincture": "azure"
+        },
+        {
+          "charge": "vol",
+          "detail": "open",
+          "pattern": "per fess",
+          "tinctures": [
+            "gules",
+            "or"
+          ],
+          "relation": "the lion between the vol"
+        }
+      ]
+    },
+    "mantling": {
+      "outside": "azure",
+      "lining": "or"
+    }
+  },
+  "blazon": "Or semy of billets Azure, a lion rampant Azure.",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

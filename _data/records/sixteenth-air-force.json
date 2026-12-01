@@ -1,0 +1,44 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:sixteenth-air-force",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Sixteenth Air Force (Air Forces Cyber)"
+  },
+  "status": "granted",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "azure"
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "bend",
+          "tincture": "azure",
+          "detail": "semé of mullets, fimbriated Argent"
+        },
+        {
+          "kind": "charge",
+          "name": "numeral",
+          "detail": "“16”",
+          "tincture": "or",
+          "position": "overall"
+        },
+        {
+          "kind": "ordinary",
+          "name": "bordure",
+          "detail": "diminished",
+          "tincture": "or"
+        }
+      ]
+    }
+  },
+  "blazon": "Azure, a bend of the like semé of mullets and fimbriated Argent, overall the numeral “16” Or, all within a diminished bordure Yellow. Attached below the shield, a White scroll edged with a narrow Yellow border and inscribed with the designation “SIXTEENTH AIR FORCE” in Ultramarine Blue letters. (Emblem blazon as published in the Sixteenth Air Force's official history; the Air Force Historical Research Agency records the emblem as approved 4 April 1958, newest rendition 3 September 2003.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "Emblem blazon as published in the Sixteenth Air Force's official history. The bordure and scroll lettering are described as Yellow and Ultramarine Blue in the emblem blazon."
+}

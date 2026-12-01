@@ -1,0 +1,61 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:lyndon-b-johnson",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Lyndon B. Johnson"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "azure"
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "saltire",
+          "tincture": "gules",
+          "detail": "fimbriated Argent",
+          "charges": [
+            {
+              "kind": "charge",
+              "name": "mullet",
+              "tincture": "or"
+            }
+          ]
+        },
+        {
+          "kind": "charge",
+          "name": "eagle",
+          "number": 4,
+          "attitude": "displayed"
+        }
+      ]
+    },
+    "crest": {
+      "elements": [
+        {
+          "charge": "armed hand",
+          "tincture": "argent"
+        },
+        {
+          "charge": "eagle",
+          "attitude": "rising",
+          "tincture": "or",
+          "relation": "supported by the armed hand"
+        }
+      ]
+    },
+    "motto": {
+      "text": "Nobilitatis virtus non stemma character",
+      "language": "la"
+    }
+  },
+  "blazon": "Azure, on a saltire Gules fimbriated Argent between four eagles displayed, a mullet Or.",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

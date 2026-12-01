@@ -1,0 +1,46 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:archdiocese-of-san-antonio",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Archdiocese of San Antonio"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "azure"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "cross quadrate",
+          "tincture": "argent",
+          "position": "in the centre",
+          "charges": [
+            {
+              "kind": "charge",
+              "name": "tau cross",
+              "tincture": "azure"
+            }
+          ]
+        },
+        {
+          "kind": "charge",
+          "name": "star",
+          "tincture": "argent",
+          "position": "in dexter chief"
+        }
+      ]
+    },
+    "external_ornaments": [
+      "the shield ensigned with a mitre"
+    ]
+  },
+  "blazon": "Azure, on a cross quadrate in the centre Argent a Tau-cross of the first; in dexter chief a star of the second. The shield is ensigned with a mitre. (Blazon as recorded in Heuser, Some Recent Episcopal Arms, The American Ecclesiastical Review, 1916.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:jose-eligio-sanchez",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Jose Eligio Sanchez"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "per pale"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "castle",
+          "detail": "triple towered, masoned Sable, each tower bearing a flagpole flying a pennant (dexter Azure; centre Argent, a cross Gules; sinister Argent, a saltire Gules)",
+          "tincture": "argent",
+          "position": "in dexter (field Vert)"
+        },
+        {
+          "kind": "ordinary",
+          "name": "base wavy",
+          "tincture": "azure",
+          "position": "in dexter base",
+          "charges": [
+            {
+              "kind": "ordinary",
+              "name": "barrulets wavy",
+              "number": 3,
+              "tincture": "argent"
+            }
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "name": "bends",
+          "number": 2,
+          "tincture": "or",
+          "detail": "fimbriated Gules",
+          "position": "in sinister chief (field Argent)"
+        },
+        {
+          "kind": "charge",
+          "name": "lion",
+          "attitude": "ancient rampant",
+          "tincture": "sable",
+          "position": "in sinister chief, overall"
+        },
+        {
+          "kind": "charge",
+          "name": "tower",
+          "tincture": "or",
+          "detail": "masoned Sable",
+          "position": "in sinister base (field Gules)"
+        }
+      ]
+    },
+    "crest": {
+      "elements": [
+        {
+          "charge": "tower",
+          "tincture": "argent",
+          "detail": "masoned Sable"
+        },
+        {
+          "charge": "crossbow",
+          "tincture": "proper",
+          "relation": "issuant from the tower"
+        }
+      ]
+    },
+    "motto": {
+      "text": "In Honorem Omnium Patrum Meorum",
+      "language": "la"
+    }
+  },
+  "blazon": "Per Pale to dexter Vert a castle triple towered Argent masoned Sable each Tower bearing a flagpole flying a pennant, the dexter Azure, the centre Argent a cross Gules and the sinister Argent a saltire Gules, on a Base wavy Azure three Barrulets wavy Argent; to sinister per fess in Chief Argent two Bends Or Fimbriated Gules overall a Lion ancient rampant Sable in Base Gules a Tower Or masoned Sable co-joint to dexter with a Scaling Ladder Or debruised by an Armored Knight Proper climbing up half way. (Blazon as recorded in the register of the Society of American Armigers.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}
