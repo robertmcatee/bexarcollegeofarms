@@ -1,0 +1,44 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:state-of-texas",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "State of Texas"
+  },
+  "status": "by statute",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "azure"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "mullet",
+          "number": 1,
+          "tincture": "argent",
+          "detail": "of five points"
+        }
+      ]
+    },
+    "supporters": [
+      {
+        "charge": "branch of olive"
+      },
+      {
+        "charge": "branch of live oak"
+      }
+    ],
+    "motto": {
+      "text": "Friendship",
+      "language": "en"
+    }
+  },
+  "blazon": "\"The state arms are a five-pointed white star, on an azure background, encircled by olive and live oak branches.\" (Texas Government Code § 3101.002(a), carrying forward the Act of the Congress of the Republic of Texas of 25 January 1839.) Azure, a mullet of five points Argent.",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "Entered at the head of the Roll. This College bears the olive and live oak branches as supporters, tied with a ribbon Or, and the motto on a scroll; the State's standard design bears the star and branches alone, with no shield and no ground."
+}

@@ -1,0 +1,66 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:daniel-mcatee",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Daniel McAtee"
+  },
+  "status": "attributed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "or"
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "bend",
+          "tincture": "azure",
+          "charges": [
+            {
+              "kind": "charge",
+              "name": "sword",
+              "tincture": "or"
+            }
+          ]
+        },
+        {
+          "kind": "charge",
+          "name": "hurt",
+          "number": 2,
+          "tincture": "azure"
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "or",
+        "azure"
+      ],
+      "elements": [
+        {
+          "charge": "arrow",
+          "number": 6,
+          "tincture": "or",
+          "arrangement": "three in bend and three in bend sinister, points upwards, fretted"
+        },
+        {
+          "charge": "serpent",
+          "tincture": "azure",
+          "relation": "entwined with the arrows"
+        }
+      ]
+    },
+    "motto": {
+      "text": "Age Quod Agis",
+      "language": "la"
+    }
+  },
+  "blazon": "Or, on a bend Azure a sword Or, between two hurts.",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "Attributed arms, devised and entered by his brother Robert McAtee in his memory (1982-2015); Daniel bore no arms in his lifetime. The crest is the family's shared crest, differenced for Daniel by the serpent Azure."
+}
