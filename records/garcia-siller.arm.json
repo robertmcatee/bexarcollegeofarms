@@ -1,0 +1,55 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:garcia-siller",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Gustavo García-Siller"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "per fess"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "roundel",
+          "tincture": "or",
+          "position": "in chief (field Vert)",
+          "charges": [
+            {
+              "kind": "charge",
+              "name": "flames",
+              "tincture": "gules"
+            },
+            {
+              "kind": "charge",
+              "name": "dove",
+              "detail": "the Holy Spirit descending",
+              "tincture": "argent"
+            }
+          ]
+        },
+        {
+          "kind": "charge",
+          "name": "head and shoulders of Our Lady of Guadalupe",
+          "detail": "vested in her mantle spangled with stars Or, upon a glory Or",
+          "position": "in base"
+        }
+      ]
+    },
+    "external_ornaments": [
+      "an archiepiscopal cross Or behind the shield",
+      "a green galero with ten tassels on either side"
+    ],
+    "motto": {
+      "text": "Ven Holy Spirit Ven"
+    }
+  },
+  "blazon": "Per fess: in chief Vert, the Holy Spirit in the form of a dove descending Argent within a roundel Or charged with flames Gules; in base, upon a glory Or, the head and shoulders of Our Lady of Guadalupe, vested in her mantle spangled with stars Or. Behind the shield an archiepiscopal cross Or; above, a green galero with ten tassels on either side. (Blazon rendered descriptively from the published depiction.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

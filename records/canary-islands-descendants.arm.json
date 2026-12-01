@@ -1,0 +1,54 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:canary-islands-descendants",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Canary Islands Descendants Association"
+  },
+  "status": "by statute",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "azure"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "island",
+          "number": 7,
+          "tincture": "argent",
+          "arrangement": "two, two, two and one in base"
+        }
+      ]
+    },
+    "supporters": [
+      {
+        "charge": "dog",
+        "tincture": "proper",
+        "detail": "collared",
+        "side": "dexter"
+      },
+      {
+        "charge": "dog",
+        "tincture": "proper",
+        "detail": "collared",
+        "side": "sinister"
+      }
+    ],
+    "external_ornaments": [
+      "the shield ensigned with the royal crown of Spain",
+      "beneath, a scroll Argent inscribed OCÉANO"
+    ],
+    "motto": {
+      "text": "Océano",
+      "language": "es"
+    }
+  },
+  "blazon": "Azure, seven islands Argent, well ordered, two, two, two and one in base; the shield ensigned with the royal crown of Spain, supported by two dogs proper, collared, and beneath a scroll Argent inscribed OCÉANO. (The arms of the Canary Islands, as set by the Statute of Autonomy of the Canary Islands, 1982 — borne entire at the centre of the Association's seal, whose legend reads CANARY ISLANDS DESCENDANTS ASSOCIATION, SAN ANTONIO, TEXAS, with the date MARCH 9, 1731 below.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "The arms of the Canary Islands, as set by the Statute of Autonomy of the Canary Islands, 1982, borne entire at the centre of the Association's seal."
+}

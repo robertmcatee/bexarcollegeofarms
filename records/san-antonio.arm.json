@@ -1,0 +1,53 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:san-antonio",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "City of San Antonio"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "per pale"
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "tau cross",
+          "tincture": "azure",
+          "position": "overall"
+        },
+        {
+          "kind": "charge",
+          "name": "mullet",
+          "tinctures": [
+            "azure",
+            "argent"
+          ],
+          "position": "in sinister chief"
+        },
+        {
+          "kind": "charge",
+          "name": "the Alamo",
+          "tincture": "argent",
+          "position": "in sinister base"
+        }
+      ]
+    },
+    "external_ornaments": [
+      "a mural crown Or above the shield",
+      "below the shield, a banner inscribed LIBERTATIS CUNABULA"
+    ],
+    "motto": {
+      "text": "Libertatis Cunabula",
+      "language": "la"
+    }
+  },
+  "blazon": "Per pale: dexter, Or and Gules over Argent semy of ermine spots Sable, overall a tau cross Azure; sinister, Gules, in chief a mullet Azure and Argent, in base the Alamo Argent. Above the shield, a mural crown Or; below, a banner inscribed LIBERTATIS CUNABULA. (Blazon rendered descriptively from the published depiction; the official blazon is to be confirmed.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "Blazon rendered descriptively from the published depiction; the official blazon is to be confirmed. Dexter: Or and Gules over Argent semy of ermine spots Sable."
+}

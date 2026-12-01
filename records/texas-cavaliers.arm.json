@@ -1,0 +1,51 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:texas-cavaliers",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Texas Cavaliers"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "argent"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "horseman",
+          "detail": "with a lance, cloaked and plumed Gules",
+          "tincture": "sable"
+        },
+        {
+          "kind": "ordinary",
+          "name": "bordure",
+          "pattern": "paly",
+          "tinctures": [
+            "argent",
+            "gules"
+          ]
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "argent",
+        "gules"
+      ],
+      "elements": [
+        {
+          "charge": "mullet",
+          "tincture": "azure"
+        }
+      ]
+    }
+  },
+  "blazon": "Argent, a horseman with a lance Sable, cloaked and plumed Gules, within a bordure paly Argent and Gules. Crest: on a wreath Argent and Gules, a mullet Azure.",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

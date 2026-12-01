@@ -1,0 +1,71 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:tim-mcatee",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Tim McAtee"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "sable"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "arrow",
+          "number": 6,
+          "tincture": "or",
+          "arrangement": "three in bend and three in bend sinister, points upwards, fretted"
+        },
+        {
+          "kind": "ordinary",
+          "name": "chief",
+          "tincture": "or",
+          "charges": [
+            {
+              "kind": "charge",
+              "name": "serpent",
+              "attitude": "naiant",
+              "tincture": "sable"
+            }
+          ]
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "or",
+        "sable"
+      ],
+      "elements": [
+        {
+          "charge": "arrow",
+          "number": 6,
+          "tincture": "or",
+          "arrangement": "three in bend and three in bend sinister, points upwards, fretted"
+        },
+        {
+          "charge": "serpent",
+          "tincture": "sable",
+          "relation": "entwined with the arrows"
+        }
+      ]
+    },
+    "mantling": {
+      "outside": "sable",
+      "lining": "or"
+    },
+    "motto": {
+      "text": "In Utroque Paratus",
+      "language": "la"
+    }
+  },
+  "blazon": "Sable, six arrows, three in bend and three in bend sinister, points upwards, fretted Or, on a chief Or a serpent naiant Sable.",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:amedd-regiment",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Army Medical Department Regiment"
+  },
+  "status": "granted",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "per pale"
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "chief",
+          "tincture": "azure",
+          "position": "in dexter (field paly of thirteen Gules and Argent)",
+          "charges": [
+            {
+              "kind": "charge",
+              "name": "mullet",
+              "number": 20,
+              "tincture": "argent",
+              "arrangement": "in four rows of five each"
+            }
+          ]
+        },
+        {
+          "kind": "charge",
+          "name": "staff",
+          "position": "in sinister (field Argent)",
+          "charges": [
+            {
+              "kind": "charge",
+              "name": "serpent",
+              "tincture": "vert"
+            }
+          ]
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "argent",
+        "azure"
+      ],
+      "elements": [
+        {
+          "charge": "cock",
+          "attitude": "reguardant",
+          "tincture": "proper",
+          "detail": "upon a mound Argent (Silver Gray)"
+        }
+      ]
+    },
+    "motto": {
+      "text": "Experientia et Progressus",
+      "language": "la"
+    }
+  },
+  "blazon": "Per pale; to dexter, paly of thirteen Gules and Argent, on a chief Azure, twenty mullets in four rows of five each of the second: to sinister, Argent, a staff entwined with a serpent Vert. (Blazon of the U.S. Army Institute of Heraldry, quoted verbatim; the current design was approved 31 October 2014, rescinding the design approved 17 April 1986.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "Blazon of the U.S. Army Institute of Heraldry, quoted verbatim in the blazon view; the current design was approved 31 October 2014. In sinister, a staff entwined with a serpent Vert."
+}

@@ -1,0 +1,52 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:502d-air-base-wing",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "502d Air Base Wing"
+  },
+  "status": "granted",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "per pale",
+        "tinctures": [
+          "azure",
+          "vert"
+        ]
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "pale",
+          "detail": "nebuly (a nebulee palewise)",
+          "tincture": "or"
+        },
+        {
+          "kind": "charge",
+          "name": "mullet",
+          "detail": "couped, issuant at nombril",
+          "tincture": "gules"
+        },
+        {
+          "kind": "charge",
+          "name": "mullet",
+          "detail": "surmounting the first, inner fimbriation of the first",
+          "tincture": "argent"
+        },
+        {
+          "kind": "ordinary",
+          "name": "bordure",
+          "detail": "diminished",
+          "tincture": "or"
+        }
+      ]
+    }
+  },
+  "blazon": "Per pale Azure and Vert a nebulee palewise Or, issuant at nombril a mullet couped Gules, surmounted by a second mullet Argent inner fimbriation of the first; all within a diminished bordure Or. Attached below the shield, a White scroll edged with a narrow Yellow border and inscribed '502D AIR BASE WING' in Blue letters. (Emblem blazon of the Air Force Historical Research Agency, quoted verbatim; the U.S. Army Institute of Heraldry carries the same wording for the wing's groups.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "Emblem blazon of the Air Force Historical Research Agency, quoted verbatim in the blazon view."
+}

@@ -1,0 +1,69 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:andrea-mcatee",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Andrea McAtee"
+  },
+  "status": "assumed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "vert"
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "chevron",
+          "tincture": "or",
+          "charges": [
+            {
+              "kind": "ordinary",
+              "name": "chevronel wavy",
+              "tincture": "vert"
+            }
+          ]
+        },
+        {
+          "kind": "charge",
+          "name": "estoile",
+          "number": 3,
+          "tincture": "or"
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "or",
+        "vert"
+      ],
+      "elements": [
+        {
+          "charge": "arrow",
+          "number": 6,
+          "tincture": "or",
+          "arrangement": "three in bend and three in bend sinister, points upwards, fretted"
+        },
+        {
+          "charge": "serpent",
+          "tincture": "vert",
+          "relation": "entwined with the arrows"
+        }
+      ]
+    },
+    "mantling": {
+      "outside": "vert",
+      "lining": "or"
+    },
+    "motto": {
+      "text": "Prudens Sicut Serpens",
+      "language": "la"
+    }
+  },
+  "blazon": "Vert, on a chevron Or a chevronel wavy Vert, between three estoiles Or.",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  }
+}

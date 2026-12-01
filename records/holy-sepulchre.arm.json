@@ -1,0 +1,40 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:holy-sepulchre",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Equestrian Order of the Holy Sepulchre of Jerusalem"
+  },
+  "status": "attributed",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "argent"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "cross potent",
+          "tincture": "gules"
+        },
+        {
+          "kind": "charge",
+          "name": "crosslet",
+          "number": 4,
+          "tincture": "gules"
+        }
+      ]
+    },
+    "motto": {
+      "text": "Deus lo vult",
+      "language": "la"
+    }
+  },
+  "blazon": "Argent, a cross potent between four crosslets Gules. (The arms attributed to the Latin Kingdom of Jerusalem, borne by the Order with the Jerusalem cross enamelled in red — the colour of blood, for the five wounds of Christ — as the Order's own accounts of its arms describe them.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "The arms attributed to the Latin Kingdom of Jerusalem, borne by the Order."
+}

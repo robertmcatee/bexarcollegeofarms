@@ -1,0 +1,49 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:bexar-roll:aetc",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Air Education and Training Command"
+  },
+  "status": "granted",
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "azure"
+      },
+      "charges": [
+        {
+          "kind": "charge",
+          "name": "wings",
+          "detail": "a pair of stylized wings displayed",
+          "tincture": "or"
+        },
+        {
+          "kind": "charge",
+          "name": "star",
+          "detail": "five-pointed, in flat perspective, pierced by a torch",
+          "tincture": "argent"
+        },
+        {
+          "kind": "charge",
+          "name": "torch",
+          "tincture": "or",
+          "detail": "flamant Gules"
+        },
+        {
+          "kind": "ordinary",
+          "name": "bordure",
+          "detail": "diminished",
+          "tincture": "or"
+        }
+      ]
+    }
+  },
+  "blazon": "Azure, in front of a pair of stylized wings displayed Or a five-pointed star in flat perspective Argent pierced by a torch of the second flamant Gules, all within a diminished bordure of the second. Attached below the shield, a White scroll edged with a narrow Yellow border and inscribed 'AIR EDUCATION & TRAINING COMMAND' in Blue letters. (Emblem blazon as recorded by the U.S. Army Institute of Heraldry, quoted verbatim.)",
+  "provenance": {
+    "recorded_by": "College of Arms of Bexar",
+    "source": "Roll of Arms of Bexar County"
+  },
+  "notes": "Emblem blazon as recorded by the U.S. Army Institute of Heraldry. AETC Instruction 84-101 describes a crest of an eagle, a cloud formation, and a heraldic wreath; the emblem in general use is the coat of arms without the crest, so no crest is recorded here."
+}
