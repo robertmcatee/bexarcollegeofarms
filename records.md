@@ -19,11 +19,20 @@
   .markdown-body .rec-dl-list dd { margin: 0; padding: 0; }
   .rec-dl { font-size: .9em; }
   .rec-foot { border-top: 1px solid #d8d2c2; margin-top: 2em; padding-top: .9em; color: #6b6252; font-size: .9em; }
+  .markdown-body .site-nav { border-top: 3px solid #9e1b1b; text-align: center; margin: 0 0 1.6em; padding: .55em 0 0; font-variant: small-caps; letter-spacing: .08em; font-size: .92em; }
+  .markdown-body .site-nav a { color: #1a1a1a; text-decoration: none; margin: 0 .9em; padding-bottom: .18em; }
+  .markdown-body .site-nav a:hover { color: #9e1b1b; }
+  .markdown-body .site-nav .current { color: #9e1b1b; margin: 0 .9em; padding-bottom: .18em; border-bottom: 2px solid #9e1b1b; }
 </style>
+
+<nav class="site-nav" aria-label="Site">
+  <a href="{{ site.baseurl }}/">The Roll</a>
+  <span class="current" aria-current="page">The Records</span>
+  <a href="https://github.com/robertmcatee/armorial-record-format">Armorial Record Format</a>
+</nav>
 
 <h1 class="rec-title">Armorial Records</h1>
 <p class="rec-sub">The Roll of Arms of Bexar County, kept as data</p>
-<p class="rec-back"><a href="{{ site.baseurl }}/">&larr; The Roll of Arms</a></p>
 
 <p>Every entry of the Roll is also kept as a structured record in the
 <a href="https://github.com/robertmcatee/armorial-record-format">Armorial Record Format</a>:
