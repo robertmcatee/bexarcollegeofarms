@@ -23,6 +23,7 @@
   .markdown-body .site-nav a { color: #1a1a1a; text-decoration: none; margin: 0 .9em; padding-bottom: .18em; }
   .markdown-body .site-nav a:hover { color: #9e1b1b; }
   .markdown-body .site-nav .current { color: #9e1b1b; margin: 0 .9em; padding-bottom: .18em; border-bottom: 2px solid #9e1b1b; }
+  .markdown-body > h1:first-child { display: none; }
 </style>
 
 <nav class="site-nav" aria-label="Site">
