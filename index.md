@@ -24,7 +24,17 @@
   .img-toggle { font-family: inherit; font-variant: small-caps; letter-spacing: .06em; font-size: .95em; color: #8a6d2f; background: none; border: 1px solid #8a6d2f; border-radius: 2em; padding: .25em 1em; cursor: pointer; }
   .img-toggle:hover { background: #f3ecd9; }
   .toggle-wrap { text-align: center; margin-top: .4em; }
+  .markdown-body .site-nav { border-top: 3px solid #9e1b1b; text-align: center; margin: 0 0 1.6em; padding: .55em 0 0; font-variant: small-caps; letter-spacing: .08em; font-size: .92em; }
+  .markdown-body .site-nav a { color: #1a1a1a; text-decoration: none; margin: 0 .9em; padding-bottom: .18em; }
+  .markdown-body .site-nav a:hover { color: #9e1b1b; }
+  .markdown-body .site-nav .current { color: #9e1b1b; margin: 0 .9em; padding-bottom: .18em; border-bottom: 2px solid #9e1b1b; }
 </style>
+
+<nav class="site-nav" aria-label="Site">
+  <span class="current" aria-current="page">The Roll</span>
+  <a href="{{ site.baseurl }}/records.html">The Records</a>
+  <a href="https://github.com/robertmcatee/armorial-record-format">Armorial Record Format</a>
+</nav>
 
 <div class="masthead">
   <h1>College of Arms of Bexar</h1>
