@@ -25,6 +25,7 @@
   .markdown-body .site-nav a:hover { color: #9e1b1b; }
   .markdown-body .site-nav .current { color: #9e1b1b; margin: 0 .9em; padding-bottom: .18em; border-bottom: 2px solid #9e1b1b; }
   .markdown-body > h1:first-child { display: none; }
+  .markdown-body, .markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4, .markdown-body h5, .markdown-body h6 { font-family: "Tobacco Serif", Georgia, serif; }
 </style>
 
 <nav class="site-nav" aria-label="Site">
