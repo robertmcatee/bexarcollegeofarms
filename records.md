@@ -1,11 +1,12 @@
 ---
 ---
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <style>
-  body { font-family: "Cormorant Garamond", "Cormorant", Palatino, Georgia, serif; font-size: 20px; max-width: 44em; margin: 2em auto; padding: 0 1em; line-height: 1.5; color: #1a1a1a; background: #fdfcf8; }
+  @font-face { font-family: "Tobacco Serif"; src: url('{{ site.baseurl }}/assets/fonts/TobaccoSerif-Regular-0.5.otf') format('opentype'); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Tobacco Serif"; src: url('{{ site.baseurl }}/assets/fonts/TobaccoSerif-Italic-0.5.otf') format('opentype'); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Tobacco Serif"; src: url('{{ site.baseurl }}/assets/fonts/TobaccoSerif-Bold-0.5.otf') format('opentype'); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Tobacco Serif"; src: url('{{ site.baseurl }}/assets/fonts/TobaccoSerif-BoldItalic-0.5.otf') format('opentype'); font-weight: 700; font-style: italic; font-display: swap; }
+  body { font-family: "Tobacco Serif", Georgia, serif; font-size: 20px; max-width: 44em; margin: 2em auto; padding: 0 1em; line-height: 1.5; color: #1a1a1a; background: #f7f1e1; }
   .rec-title { text-align: center; font-weight: 600; letter-spacing: .04em; font-size: 1.9em; margin: 0 0 .2em; }
   .rec-sub { text-align: center; color: #6b6252; font-style: italic; margin: 0 0 1em; }
   .rec-back { text-align: center; margin-bottom: 1.6em; font-size: .9em; }
