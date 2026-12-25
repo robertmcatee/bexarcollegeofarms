@@ -40,8 +40,6 @@
   <a href="{{ site.baseurl }}/records.html">The Records</a>
   <a href="https://github.com/robertmcatee/armorial-record-format">Armorial Record Format</a>
 
-  <a href="https://robertmcatee.net/">Robert McAtee</a>
-  <a href="https://robertmcatee.net/projects">Projects</a>
 </nav>
 
 <div class="masthead">
