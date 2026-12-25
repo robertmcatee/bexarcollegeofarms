@@ -35,8 +35,6 @@
   <span class="current" aria-current="page">The Records</span>
   <a href="https://github.com/robertmcatee/armorial-record-format">Armorial Record Format</a>
 
-  <a href="https://robertmcatee.net/">Robert McAtee</a>
-  <a href="https://robertmcatee.net/projects">Projects</a>
 </nav>
 
 <h1 class="rec-title">Armorial Records</h1>
