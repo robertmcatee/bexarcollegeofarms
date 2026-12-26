@@ -36,7 +36,7 @@ title: "The Roll of Arms"
   .markdown-body img { background-color: transparent; }
 </style>
 
-<div style="background:#58111A;color:#DAA520;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;display:flex;justify-content:space-between;align-items:center;padding:7px 14px;font-size:13.5px;line-height:1.4"><a href="https://robertmcatee.net/" style="color:#DAA520;text-decoration:none;letter-spacing:.14em">ROBERT MᶜATEE</a><span><a href="https://robertmcatee.net/projects" style="color:#DAA520;text-decoration:none;margin-left:16px">Projects</a><a href="https://robertmcatee.net/log" style="color:#DAA520;text-decoration:none;margin-left:16px">The Log</a></span></div>
+<div style="position:absolute;top:0;left:0;right:0;z-index:10;background:#58111A;color:#DAA520;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;display:flex;justify-content:space-between;align-items:center;padding:7px 14px;font-size:13.5px;line-height:1.4"><a href="https://robertmcatee.net/" style="color:#DAA520;text-decoration:none;letter-spacing:.14em">ROBERT MᶜATEE</a><span><a href="https://robertmcatee.net/projects" style="color:#DAA520;text-decoration:none;margin-left:16px">Projects</a><a href="https://robertmcatee.net/log" style="color:#DAA520;text-decoration:none;margin-left:16px">The Log</a></span></div>
 <nav class="site-nav" aria-label="Site">
   <span class="current" aria-current="page">The Roll</span>
   <a href="{{ site.baseurl }}/records.html">The Records</a>
