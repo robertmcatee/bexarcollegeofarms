@@ -48,7 +48,7 @@ the achievement as data, the blazon as its generated view, and a downloadable
 record file for each bearer. One entry, the Isle&ntilde;o Founders of San Fernando
 de B&eacute;xar, bears no arms and so has no record.</p>
 
-{% assign slugs = "state-of-texas bexar-county san-antonio utsa archdiocese-of-san-antonio lyndon-b-johnson john-o-meusebach carl-of-solms-braunfels ernst-von-coreth garcia-siller boulette cepeda janak diocese-of-west-texas order-of-the-alamo holy-sepulchre texas-cavaliers 141st-infantry amedd-regiment aetc sixteenth-air-force 37th-training-wing 502d-air-base-wing san-antonio-german-club canary-islands-descendants los-bexarenos jose-eligio-sanchez tim-mcatee daniel-mcatee andrea-mcatee robert-mcatee" | split: " " %}
+{% assign slugs = "robert-mcatee state-of-texas bexar-county san-antonio utsa archdiocese-of-san-antonio lyndon-b-johnson john-o-meusebach carl-of-solms-braunfels ernst-von-coreth garcia-siller boulette cepeda janak diocese-of-west-texas order-of-the-alamo holy-sepulchre texas-cavaliers 141st-infantry amedd-regiment aetc sixteenth-air-force 37th-training-wing 502d-air-base-wing san-antonio-german-club canary-islands-descendants los-bexarenos jose-eligio-sanchez tim-mcatee daniel-mcatee andrea-mcatee" | split: " " %}
 {% for slug in slugs %}
 {% assign rec = site.data.records[slug] %}
 {% if rec %}
