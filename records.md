@@ -27,6 +27,8 @@ title: "Armorial Records"
   .markdown-body > h1:first-child { display: none; }
   .markdown-body, .markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4, .markdown-body h5, .markdown-body h6 { font-family: "Tobacco Serif", Georgia, serif; }
   .markdown-body img { background-color: transparent; }
+  .markdown-body .estate-footer-title { margin: 0 0 5px; }
+  .markdown-body .estate-colophon { margin: 16px 0 4px; }
 </style>
 
 <div data-estate-ribbon style="position:absolute;top:0;left:0;right:0;z-index:10"></div>
