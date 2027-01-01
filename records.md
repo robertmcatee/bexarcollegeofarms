@@ -6,22 +6,22 @@ title: "Armorial Records"
 <script src="https://robertmcatee.net/assets/estate/estate.js" defer></script>
 
 <style>
-  body { font-family: "Tobacco Serif", Georgia, serif; font-size: 20px; max-width: 44em; margin: 2em auto; padding: 0 1em; line-height: 1.5; color: #1a1a1a; background: #f7f1e1; }
+  body { font-family: "Tobacco Serif", Georgia, serif; font-size: 20px; max-width: 44em; margin: 2em auto; padding: 0 1em; line-height: 1.5; color: #33241a; background: #f7f1e1; }
   .rec-title { text-align: center; font-weight: 600; letter-spacing: .04em; font-size: 1.9em; margin: 0 0 .2em; }
-  .rec-sub { text-align: center; color: #6b6252; font-style: italic; margin: 0 0 1em; }
+  .rec-sub { text-align: center; color: #7a6a55; font-style: italic; margin: 0 0 1em; }
   .rec-back { text-align: center; margin-bottom: 1.6em; font-size: .9em; }
   a { color: #8a6d2f; }
-  .rec-entry { border-top: 1px solid #d8d2c2; padding: 1.4em 0 .4em; }
+  .rec-entry { border-top: 1px solid #c9ba98; padding: 1.4em 0 .4em; }
   .rec-entry h2 { font-weight: 600; font-size: 1.35em; margin: 0 0 .2em; text-align: left; letter-spacing: 0; }
-  .rec-status { color: #6b6252; font-style: italic; margin: 0 0 .7em; }
+  .rec-status { color: #7a6a55; font-style: italic; margin: 0 0 .7em; }
   .rec-blazon { font-size: 1.02em; line-height: 1.55; margin: 0 0 .8em; }
   .markdown-body .rec-dl-list { display: grid; grid-template-columns: 6.5em 1fr; gap: .2em .7em; margin: 0 0 .7em; font-size: .95em; }
   .markdown-body .rec-dl-list dt { color: #8a6d2f; font-variant: small-caps; letter-spacing: .04em; font-weight: 600; font-style: normal; margin: 0; padding: 0; }
   .markdown-body .rec-dl-list dd { margin: 0; padding: 0; }
   .rec-dl { font-size: .9em; }
-  .rec-foot { border-top: 1px solid #d8d2c2; margin-top: 2em; padding-top: .9em; color: #6b6252; font-size: .9em; }
+  .rec-foot { border-top: 1px solid #c9ba98; margin-top: 2em; padding-top: .9em; color: #7a6a55; font-size: .9em; }
   .markdown-body .site-nav { border-top: 3px solid #9e1b1b; text-align: center; margin: 0 0 1.6em; padding: .55em 0 0; font-variant: small-caps; letter-spacing: .08em; font-size: .92em; }
-  .markdown-body .site-nav a { color: #1a1a1a; text-decoration: none; margin: 0 .9em; padding-bottom: .18em; }
+  .markdown-body .site-nav a { color: #33241a; text-decoration: none; margin: 0 .9em; padding-bottom: .18em; }
   .markdown-body .site-nav a:hover { color: #9e1b1b; }
   .markdown-body .site-nav .current { color: #9e1b1b; margin: 0 .9em; padding-bottom: .18em; border-bottom: 2px solid #9e1b1b; }
   .markdown-body > h1:first-child { display: none; }

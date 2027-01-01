@@ -6,10 +6,10 @@ title: "The Roll of Arms"
 <script src="https://robertmcatee.net/assets/estate/estate.js" defer></script>
 
 <style>
-  body { font-family: "Tobacco Serif", Georgia, serif; font-size: 20px; max-width: 44em; margin: 2em auto; padding: 0 1em; line-height: 1.5; color: #1a1a1a; background: #f7f1e1; }
+  body { font-family: "Tobacco Serif", Georgia, serif; font-size: 20px; max-width: 44em; margin: 2em auto; padding: 0 1em; line-height: 1.5; color: #33241a; background: #f7f1e1; }
   .masthead { text-align: center; }
   .masthead h1 { font-size: 2em; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; margin: 0; line-height: 1.2; text-align: center; }
-  .masthead .spanish { text-transform: uppercase; letter-spacing: .32em; font-size: .72em; color: #6b6252; margin-top: .7em; }
+  .masthead .spanish { text-transform: uppercase; letter-spacing: .32em; font-size: .72em; color: #7a6a55; margin-top: .7em; }
   .masthead .registrum { font-style: italic; font-size: 1.18em; color: #9e1b1b; margin-top: .45em; }
   .rule { border: 0; border-top: 2px solid #8a6d2f; margin: 1.4em 0; }
   h2 { text-align: center; letter-spacing: .04em; font-weight: 600; }
@@ -26,7 +26,7 @@ title: "The Roll of Arms"
   .img-toggle:hover { background: #f3ecd9; }
   .toggle-wrap { text-align: center; margin-top: .4em; }
   .markdown-body .site-nav { border-top: 3px solid #9e1b1b; text-align: center; margin: 0 0 1.6em; padding: .55em 0 0; font-variant: small-caps; letter-spacing: .08em; font-size: .92em; }
-  .markdown-body .site-nav a { color: #1a1a1a; text-decoration: none; margin: 0 .9em; padding-bottom: .18em; }
+  .markdown-body .site-nav a { color: #33241a; text-decoration: none; margin: 0 .9em; padding-bottom: .18em; }
   .markdown-body .site-nav a:hover { color: #9e1b1b; }
   .markdown-body .site-nav .current { color: #9e1b1b; margin: 0 .9em; padding-bottom: .18em; border-bottom: 2px solid #9e1b1b; }
   .markdown-body > h1:first-child { display: none; }

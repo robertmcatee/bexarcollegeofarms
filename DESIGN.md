@@ -32,20 +32,20 @@ Heraldry is the subject, in the formal register above the house style.
 | Role | Value | Use |
 |---|---|---|
 | Record paper | `#f7f1e1` | `body` background |
-| Body ink | `#1a1a1a` | `body` text, site-nav links |
+| Body ink | `#33241a` | `body` text, site-nav links |
 | Accent gold-brown | `#8a6d2f` | Rules, labels, filter buttons, Records links |
 | Accent red | `#9e1b1b` | Registrum line, site-nav top border / hover / current |
-| Muted brown-grey | `#6b6252` | Spanish subtitle, Records subtitle and status lines |
+| Muted | `#7a6a55` | Spanish subtitle, Records subtitle and status lines |
 | Hover tile | `#f3ecd9` | Filter / toggle button hover |
 | Credit grey | `#666` | Image credits (Roll) |
-| Records divider | `#d8d2c2` | Record entry and foot top borders (Records) |
+| Records divider | `#c9ba98` | Record entry and foot top borders (Records) |
 
-Deviations from the Record tokens of record, stated as coded: the body
-ink is `#1a1a1a`, not Record ink `#33241a`; the muted is `#6b6252`, not
-Record muted `#7a6a55`; the Records divider is `#d8d2c2`, not Record
-border `#c9ba98`; and neither accent (`#8a6d2f`, `#9e1b1b`) is a livery
-colour — the livery pair `#86160E` / `#BC8A4A` appears on these pages
-only inside the kit ribbon and footer.
+The body tokens now match the Record tokens of record: ink `#33241a`,
+muted `#7a6a55`, border `#c9ba98`. The earlier drift (ink `#1a1a1a`,
+muted `#6b6252`, divider `#d8d2c2`) was brought onto the Record values
+on 2027-01-01 on Robert's ruling. One deviation stands: neither accent
+(`#8a6d2f`, `#9e1b1b`) is a livery colour — the livery pair `#86160E` /
+`#BC8A4A` appears on these pages only inside the kit ribbon and footer.
 
 ## Fonts
 
