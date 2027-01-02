@@ -97,10 +97,26 @@ Conformant, verified in the source and in the live HTML of both pages,
   `.markdown-body .estate-colophon { margin: 16px 0 4px; }` — it counters
   the Jekyll theme's paragraph margins and is not a copy of a shared block.
 
-## Dark mode
+## Dark mode — the night scheme
 
-None in the page code. Neither `index.md` nor `records.md` carries
-`prefers-color-scheme` rules or a `color-scheme` meta.
+The canon night scheme (Style of Record, "The night scheme," ruled
+2027-01-02) is applied: each page's inline `<style>` ends with a
+`@media (prefers-color-scheme: dark)` block mapping its tokens by
+role — body ink `#f7f1e1` on ground `#171009`, muted `#b39b72`,
+rules `#8a7a58`, tile `#241a12` (the filter-button hover ground).
+No toggle, no JavaScript; light rendering is unchanged, and there
+is still no `color-scheme` meta. The grouped footer takes the
+kit's own night block in estate.css.
+
+The Roll's two accents stand outside the scheme, unruled and
+untouched: `#8a6d2f` (rule, labels, filter buttons, and — on the
+Records page — every link) and `#9e1b1b` (the registrum line, the
+site-nav rule, current and hover states). Measured on the night
+ground `#171009` on 2027-01-02: `#8a6d2f` is 3.87:1 and `#9e1b1b`
+is 2.36:1 — the red fails text legibility at night, the gold-brown
+passes for large and bold text only. Both await Robert's ruling;
+neither was improvised here. The `.credit` grey `#666` is not an
+accent: it takes the muted role at night (`#b39b72`).
 
 ---
 
