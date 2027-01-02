@@ -34,6 +34,17 @@ title: "The Roll of Arms"
   .markdown-body img { background-color: transparent; }
   .markdown-body .estate-footer-title { margin: 0 0 5px; }
   .markdown-body .estate-colophon { margin: 16px 0 4px; }
+  /* The night scheme (Style of Record, ruled 2027-01-02), by role.
+     The two accents (#8a6d2f, #9e1b1b) are unruled and stand as set. */
+  @media (prefers-color-scheme: dark) {
+    body { color: #f7f1e1; background: #171009; }
+    .markdown-body { color: #f7f1e1; }
+    .masthead .spanish { color: #b39b72; }
+    .credit { color: #b39b72; }
+    .filters button:hover { background: #241a12; }
+    .img-toggle:hover { background: #241a12; }
+    .markdown-body .site-nav a { color: #f7f1e1; }
+  }
 </style>
 
 <div data-estate-ribbon style="position:absolute;top:0;left:0;right:0;z-index:10"></div>
