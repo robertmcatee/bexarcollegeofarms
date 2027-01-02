@@ -29,6 +29,17 @@ title: "Armorial Records"
   .markdown-body img { background-color: transparent; }
   .markdown-body .estate-footer-title { margin: 0 0 5px; }
   .markdown-body .estate-colophon { margin: 16px 0 4px; }
+  /* The night scheme (Style of Record, ruled 2027-01-02), by role.
+     The accent #8a6d2f (links, list labels) is unruled and stands. */
+  @media (prefers-color-scheme: dark) {
+    body { color: #f7f1e1; background: #171009; }
+    .markdown-body { color: #f7f1e1; }
+    .rec-sub { color: #b39b72; }
+    .rec-entry { border-top-color: #8a7a58; }
+    .rec-status { color: #b39b72; }
+    .rec-foot { border-top-color: #8a7a58; color: #b39b72; }
+    .markdown-body .site-nav a { color: #f7f1e1; }
+  }
 </style>
 
 <div data-estate-ribbon style="position:absolute;top:0;left:0;right:0;z-index:10"></div>
